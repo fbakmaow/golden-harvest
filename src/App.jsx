@@ -288,7 +288,7 @@ export default function App() {
     setEnquiryForm((prev) => ({
       ...prev,
       message: productName
-        ? `Hello Golden Crust Bakery, I would like to enquire about bulk/retail supply for ${productName}.`
+        ? `Hello Golden Harvest Bakery, I would like to enquire about bulk/retail supply for ${productName}.`
         : ""
     }));
     setEnquirySubmitted(false);
@@ -330,7 +330,7 @@ export default function App() {
                   className="block text-xl sm:text-2xl font-bold tracking-tight text-[#3E2723]"
                   style={{ fontFamily: "'Playfair Display', serif" }}
                 >
-                  Golden Crust
+                  Golden Harvest
                 </span>
                 <span className="block text-[11px] font-semibold uppercase tracking-[0.2em] text-[#B45309]">
                   Artisanal Biscuits & Toast
@@ -894,7 +894,7 @@ export default function App() {
                         “A great cup of chai deserves an unforgettable biscuit.”
                       </p>
                       <span className="block text-xs font-semibold text-[#B45309] mt-1">
-                        — Master Bakers at Golden Crust
+                        — Master Bakers at Golden Harvest
                       </span>
                     </div>
                   </div>
@@ -911,7 +911,7 @@ export default function App() {
                     Slow-Baked Perfection Since 1988
                   </h2>
                   <p className="text-[#5D4037] text-base leading-relaxed mt-4">
-                    What started as a humble neighborhood oven dedicated to crafting twice-baked Elaichi Rusks and Butter Jeera Biscuits has grown into a beloved household name. At <strong>Golden Crust Bakery</strong>, we believe true crunch cannot be rushed.
+                    What started as a humble neighborhood oven dedicated to crafting twice-baked Elaichi Rusks and Butter Jeera Biscuits has grown into a beloved household name. At <strong>Golden Harvest Bakery</strong>, we believe true crunch cannot be rushed.
                   </p>
                   <p className="text-[#5D4037] text-base leading-relaxed mt-4">
                     Every batch of our biscuits and crispy toasts is kneaded with pure dairy butter, aromatic whole spices, and zero artificial preservatives—sealed fresh to bring warmth to your family’s breakfast table.
@@ -970,7 +970,7 @@ export default function App() {
                   className="text-2xl sm:text-4xl font-bold leading-tight"
                   style={{ fontFamily: "'Playfair Display', serif" }}
                 >
-                  Stock Golden Crust Biscuits & Toasts at Your Store
+                  Stock Golden Harvest Biscuits & Toasts at Your Store
                 </h2>
                 <p className="text-[#E6D5C3] text-sm sm:text-base mt-3">
                   Looking for reliable wholesale supply, attractive retailer margins, or corporate tea-time hampers? Connect directly with our sales desk.
@@ -1006,7 +1006,7 @@ export default function App() {
                   className="text-2xl font-bold text-[#FFFDF9]"
                   style={{ fontFamily: "'Playfair Display', serif" }}
                 >
-                  Golden Crust
+                  Golden Harvest
                 </span>
               </div>
               <p className="text-sm text-[#BCAAA4] leading-relaxed">
@@ -1079,7 +1079,7 @@ export default function App() {
                 </li>
                 <li className="flex items-center gap-3">
                   <Mail className="w-5 h-5 text-[#D97706] flex-shrink-0" />
-                  <span>hello@goldencrustbakery.in</span>
+                  <span>hello@goldenharvestbakery.in</span>
                 </li>
               </ul>
               <button
@@ -1092,7 +1092,7 @@ export default function App() {
           </div>
 
           <div className="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-[#8D6E63] gap-4">
-            <p>© {new Date().getFullYear()} Golden Crust Bakery. All rights reserved.</p>
+            <p>© {new Date().getFullYear()} Golden Harvest Bakery. All rights reserved.</p>
             <p>Brand Showcase Portal • Baked with Pride</p>
           </div>
         </div>
