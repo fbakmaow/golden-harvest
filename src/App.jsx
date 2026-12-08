@@ -315,7 +315,7 @@ export default function App() {
           1. STICKY GLASSMORPHISM HEADER
          ==================================================================== */}
       <header className="sticky top-0 z-40 w-full bg-[#FFFDF9]/85 backdrop-blur-md border-b border-[#EFE5D8] transition-all">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full max-w-none mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-20">
             {/* Brand Logo */}
             <button
@@ -437,7 +437,7 @@ export default function App() {
           CONDITIONAL VIEW: PRODUCT DETAILS PAGE (FLIPKART-INSPIRED CLEAN LAYOUT)
          ==================================================================== */}
       {selectedProduct ? (
-        <main className="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+        <main className="flex-grow w-full max-w-none w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
           {/* Breadcrumb & Back Navigation */}
           <div className="flex flex-wrap items-center justify-between gap-4 mb-6 pb-4 border-b border-[#EFE5D8]">
             <button
@@ -676,7 +676,7 @@ export default function App() {
                 <div className="absolute inset-0 bg-gradient-to-r from-[#23120B]/90 via-[#23120B]/65 to-transparent" />
 
                 {/* Hero Content Container */}
-                <div className="relative z-20 max-w-7xl mx-auto h-full px-4 sm:px-6 lg:px-8 flex items-center">
+                <div className="relative z-20 w-full max-w-none mx-auto h-full px-4 sm:px-6 lg:px-8 flex items-center">
                   <div className="max-w-2xl text-[#FFFDF9]">
                     <span className="inline-block px-4 py-1.5 rounded-full bg-[#D97706]/25 border border-[#F59E0B]/40 text-[#FCD34D] text-xs font-bold tracking-[0.18em] uppercase mb-5 backdrop-blur-sm">
                       {slide.badge}
@@ -745,7 +745,7 @@ export default function App() {
           {/* ------------------------------------------------------------------
               3. BRAND QUALITY HIGHLIGHTS STRIP
              ------------------------------------------------------------------ */}
-          <section className="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-10">
+          <section className="relative z-20 w-full max-w-none mx-auto px-4 sm:px-6 lg:px-8 -mt-10">
             <div className="bg-white rounded-3xl shadow-lg border border-[#EFE5D8] p-6 sm:p-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
               {QUALITY_HIGHLIGHTS.map((item, idx) => {
                 const IconComponent = item.icon;
@@ -769,7 +769,7 @@ export default function App() {
           {/* ------------------------------------------------------------------
               4. PRODUCT SHOWCASE GRID (BISCUITS & CRISPY TOASTS ONLY)
              ------------------------------------------------------------------ */}
-          <section id="products" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+          <section id="products" className="w-full max-w-none mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
             <div className="text-center max-w-2xl mx-auto mb-12">
               <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#D97706]">
                 OUR SIGNATURE COLLECTION
@@ -877,7 +877,7 @@ export default function App() {
               5. OUR STORY / HERITAGE & TEA-TIME PAIRING SECTION
              ------------------------------------------------------------------ */}
           <section id="our-story" className="bg-[#F7EFE5] border-y border-[#E6D5C3] py-16 sm:py-24">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="w-full max-w-none mx-auto px-4 sm:px-6 lg:px-8">
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
                 <div className="lg:col-span-6">
                   <div className="relative rounded-3xl overflow-hidden shadow-xl border-4 border-white">
@@ -960,7 +960,7 @@ export default function App() {
           {/* ------------------------------------------------------------------
               6. DEALERSHIP & WHOLESALE CALLOUT BANNER
              ------------------------------------------------------------------ */}
-          <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+          <section className="w-full max-w-none mx-auto px-4 sm:px-6 lg:px-8 py-16">
             <div className="rounded-3xl bg-gradient-to-br from-[#3E2723] via-[#4E342E] to-[#2C1A12] p-8 sm:p-12 lg:p-14 text-[#FFFDF9] flex flex-col lg:flex-row items-center justify-between gap-8 shadow-xl">
               <div className="max-w-2xl text-center lg:text-left">
                 <span className="inline-block px-3.5 py-1 rounded-full bg-[#D97706]/30 text-[#FCD34D] text-xs font-bold uppercase tracking-wider mb-3">
@@ -994,7 +994,7 @@ export default function App() {
           7. FOOTER WITH BAKERY ADDRESS, HOURS & CONTACT DETAILS
          ==================================================================== */}
       <footer id="contact" className="bg-[#23140D] text-[#E6D5C3] pt-16 pb-10 border-t border-[#3E2723]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full max-w-none mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-[#3E2723]">
             {/* Brand Column */}
             <div>
